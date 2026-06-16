@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f0f,60:1a0533,100:0f0f0f&height=180&section=header&text=TECHWORK%20STUDIO&fontSize=48&fontColor=c084fc&animation=fadeIn&fontAlignY=55&desc=We+build+websites+that+don't+just+look+good+—+they+perform.&descAlignY=78&descSize=15&descColor=e2d9f3" width="100%" alt="TechWork Studio"/>
 
@@ -202,4 +202,4 @@ const TechWorkStudio = {
 [![forthebadge](https://img.shields.io/badge/Powered_by-Curiosity_%26_Coffee-1a0533?style=flat-square)](https://github.com/techworkstudio17-dot)
 [![forthebadge](https://img.shields.io/badge/Mode-Always_Shipping-7c3aed?style=flat-square)](https://github.com/techworkstudio17-dot)
 
-</div>
+</div> -->
